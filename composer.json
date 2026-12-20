@@ -1,7 +1,7 @@
 {
     "name": "yii2-framework/app-vue",
     "type": "project",
-    "description": "Yii2 web application created by yii-installer with the inertia-vue, nginx and vscode layers.",
+    "description": "Yii2 web application created by yii-installer with the inertia-vue, nginx, vscode and skills layers.",
     "keywords": [
         "yii2",
         "application",
@@ -19,7 +19,7 @@
         "yii2-extensions/inertia": "^0.6",
         "yii2-framework/starter": "^0.1.1",
         "yii2-framework/starter-frontend": "^0.1.1",
-        "yii2-framework/starter-runtime": "^0.1.3"
+        "yii2-framework/starter-runtime": "^0.1.4"
     },
     "autoload": {
         "psr-4": {
@@ -40,7 +40,8 @@
                 "yii2-framework/starter-frontend": "inertia-vue",
                 "yii2-framework/starter-runtime": [
                     "nginx",
-                    "vscode"
+                    "vscode",
+                    "skills"
                 ]
             }
         },
@@ -63,7 +64,8 @@
         "allow-plugins": {
             "php-forge/scaffold": true,
             "yiisoft/yii2-composer": true,
-            "php-forge/foxy": true
+            "php-forge/foxy": true,
+            "llm/skills": true
         },
         "sort-packages": true,
         "foxy": {
@@ -85,5 +87,9 @@
             "npm run build --if-present",
             "@php docker/host-user.php"
         ]
+    },
+    "require-dev": {
+        "llm/skills": "1.15.0",
+        "yii2-extensions/skill": "^0.1"
     }
 }
