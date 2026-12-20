@@ -21,7 +21,7 @@
 
 <p align="center">
     <strong>The Yii 22.0 application with Inertia pages in Vue that <code>yii-installer</code> creates</strong><br>
-    <em>Assembled by Composer from the starter and its <code>inertia-vue</code>, <code>nginx</code> and <code>vscode</code> layers</em>
+    <em>Assembled by Composer from the starter and its <code>inertia-vue</code>, <code>nginx</code>, <code>vscode</code> and <code>skills</code> layers</em>
 </p>
 
 ## Quick start
